@@ -57,10 +57,6 @@
   <img src="https://streak-stats.demolab.com?user=guncelburak455-sys&theme=tokyonight&hide_border=true" alt="GitHub streak"/>
 </p>
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=guncelburak455-sys&theme=tokyo-night&hide_border=true&area=true" alt="Activity graph"/>
-</p>
-
 ### 📫 Reach me
 
 - LinkedIn: [burak-ince-2b12a8391](https://www.linkedin.com/in/burak-ince-2b12a8391)
