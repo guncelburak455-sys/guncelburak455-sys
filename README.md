@@ -27,6 +27,8 @@
 | **[SecureLearn](https://github.com/guncelburak455-sys/Security-Awareness-Training-Platform)** | Security-awareness training platform with simulated phishing emails; I built the phishing simulation frontend | React, Vite, JavaScript |
 | **[Automatische Instagram-Bildgenerierung](https://github.com/guncelburak455-sys/automatische-instagram-bildgenerierung)** | Automatic image generation with text placed inside overlay shapes; I built the automatic text placement | Python |
 | **Gymus** | Invite-only training app I co-develop and use with friends: workout tracking, chat, leaderboard, running and Pomodoro | JavaScript, Supabase, Cloudflare |
+| **[Gym Management System](https://github.com/zahershaiban/GymManagementSystem)** | Team backend project: member, course and subscription management with a secure REST API, JWT (RS256) role-based auth and hexagonal architecture | Java, Quarkus, PostgreSQL, Docker |
+| **[find_command](https://github.com/Mati832/find_command)** | Team project: multithreaded file-search tool implementing a subset of the Linux `find` command, with name/type/size/mtime filters and pipeline input | C, Linux, Make |
 
 ### 🧰 Toolbox
 
